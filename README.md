@@ -41,6 +41,15 @@ Advanced Java programming with a focus on **concurrent and distributed systems**
 
 ---
 
+
+## Screenshots — Batalla de Hawkins
+
+| Inicio | Servidor concurrente | Consola remota (RMI) |
+|:---:|:---:|:---:|
+| ![Inicio](batalla-de-hawkins/Hawkins/src/gui/img/inicio.png) | ![Servidor](batalla-de-hawkins/Hawkins/src/gui/img/hawkins_server.png) | ![Consola RMI](batalla-de-hawkins/Hawkins/src/remote/img/consola.png) |
+
+---
+
 ## Project structure
 
 ```
