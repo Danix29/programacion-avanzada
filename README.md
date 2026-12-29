@@ -6,7 +6,8 @@
 ![RMI](https://img.shields.io/badge/Java%20RMI-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Threads](https://img.shields.io/badge/Multithreading-F05032?style=for-the-badge)
 ![UAH](https://img.shields.io/badge/UAH-GII-085041?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-1D9E75?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-5DCAA5?style=for-the-badge)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 </div>
 
@@ -41,6 +42,19 @@ Advanced Java programming with a focus on **concurrent and distributed systems**
 
 ---
 
+
+
+## Distributed concurrency architecture
+
+```mermaid
+flowchart LR
+    GUI["Swing Server GUI"] --- CORE["Simulation Core (16 threads)<br/>CyclicBarrier · Semaphore · ReentrantLock"]
+    CORE --- DTO["Serializable DTO Snapshots"]
+    DTO --- RMI["Java RMI Registry<br/>(port 1099)"]
+    RMI --- CLI["Remote Console Client"]
+```
+
+---
 
 ## Screenshots — Batalla de Hawkins
 
